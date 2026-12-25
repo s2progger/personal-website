@@ -2,7 +2,7 @@
 
 ## The pitch
 
-> I build AI systems and lead the teams that put them into production. I design agents that show their sources and ask for human review when the evidence falls short.
+> I build AI-native engineering workflows and lead the teams that put them into production, pairing practical tooling with clear standards and human review.
 
 Lead with the rarest intersection in the 2027 market: **proven Director+ commercial and organizational leadership paired with fresh, hands-on Principal-scope execution in production Agentic AI and distributed systems.**
 
@@ -13,7 +13,7 @@ Most leadership candidates haven’t shipped production systems since before LLM
 **Explicit boundary:** Frontline Engineering Manager and Team Lead roles are out of scope. Every public surface, outreach message and résumé targets strictly one of three lanes:
 
 1. **Executive Technical Leadership (Director+ only):** Director of Engineering, Head of AI Engineering, VP of Engineering, CTO. Lead with commercial outcomes (CostCertified YC S21, ENMAX, Spyglass) reinforced by current hands-on AI architecture and evaluation depth from Meta.
-2. **High-Compensation Principal / Staff+ IC:** Principal Software Engineer, Staff+ AI Systems Architect, Principal Full-Stack / Platform Engineer, Forward-Deployed Principal Engineer. Lead with recent hands-on architecture (agent evaluations, RAG vs. stateless tool benchmarks, fail-closed verification guardrails, immutable distributed policy systems and server-side query engineering), using executive background as proof of high autonomy and cross-functional alignment.
+2. **High-Compensation Principal / Staff+ IC:** Principal Software Engineer, Staff+ AI Systems Architect, Principal Full-Stack / Platform Engineer, Forward-Deployed Principal Engineer. Lead with AI-native engineering (coding-agent evaluations, reusable UI/CLI libraries paired with agent skills, direct stateless tooling outperforming heavier retrieval layers, fail-closed verification guardrails, immutable distributed policy systems and engineering enablement), using executive background as proof of high autonomy and cross-functional alignment.
 3. **Principal Consulting & Fractional Leadership (via [Antrica Labs](https://antricalabs.com/)):** Target Seed–Series C startups, mid-market engineering teams and operations-heavy businesses with productized offers:
    - **2-Week AI & Architecture Diagnostic Sprint** (audit one real workflow, establish ground-truth evals, deliver a repeatable test set and working improvement before wider rollout)
    - **Embedded Principal Build** (4–12 week high-leverage architecture and production delivery)
@@ -21,7 +21,7 @@ Most leadership candidates haven’t shipped production systems since before LLM
 
 ## What makes the pitch credible
 
-- **Principal-scope AI & distributed systems at Meta (Contract, 2024–Present):** Built a code-proven knowledge graph and compared graph-backed RAG against direct, stateless CLI tooling on real planning tasks, measuring accuracy, latency and token cost to inform org-wide AI direction. Audited failed evaluations back to source records to isolate retrieval gaps from stale answer keys, built fail-closed verification guardrails for autonomous remediation, and architected an immutable, versioned policy source-of-truth platform with shadow validation and serverless dispatch. _(Keep all internal names, operational data and unpublished internal measurements private.)_
+- **Principal-scope AI-native engineering & distributed systems at Meta (Contract, 2024–Present):** Measured coding-agent reliability across repeated trials to set team standards; shipped reusable React/AG Grid libraries and domain CLI suites paired with AI agent skills; created and taught full-stack Next.js workshops for backend engineers. Built direct, stateless CLI tools over live code proving simpler tooling matched or outperformed a heavier retrieval layer on accuracy, latency and token cost without extra infrastructure. Replaced brittle config files with an immutable, versioned policy platform using shadow validation and serverless dispatch, alongside fail-closed verification guardrails and Rust/Thrift server-side queries. _(Keep all internal names, operational data and unpublished internal measurements private.)_
 - **Executive product & commercial growth at CostCertified (YC S21):** Directed Product, Design and Engineering through a product-led growth shift delivering **600% subscription revenue growth** and **50% lower payment processing fees**. Earlier as Senior Lead, architected the interactive estimating engine and multi-merchant payments platform reaching **$5M in annualized payment volume** in year one.
 - **Enterprise cloud & data scale at ENMAX:** Owned architecture for Calgary’s smart metering streaming platform (Azure Databricks) and customer web applications handling **$300M in annual transactions**; migrated **50 TB** of on-prem workloads to serverless Azure Data Lake.
 - **Engineering velocity transformation at Cymax:** Led enterprise generative AI tool adoption and moved engineering to **daily production releases** via trunk-based development and automated Azure CI/CD.

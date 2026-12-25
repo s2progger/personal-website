@@ -14,10 +14,10 @@ export const experience = [
     start: "Mar 2024",
     end: "Present",
     work: [
-      "Architect production AI systems, distributed platforms and GIS tools for Meta’s global fiber network.",
-      "Built a code-proven knowledge graph and compared RAG against direct, stateless CLI tools, measuring accuracy, latency and token cost to guide org AI architecture.",
-      "Audited failed evaluations against source records to isolate retrieval gaps from stale answer keys; built fail-closed verification guardrails and human-review handoffs.",
-      "Shipped an immutable policy source-of-truth platform with shadow validation, serverless RPCs and Rust/Thrift server-side queries over multi-gigabyte snapshots.",
+      "Architect AI-native engineering workflows, distributed platforms and full-stack tools for Meta’s global fiber network.",
+      "Measured coding-agent reliability across repeated trials to set team standards; shipped reusable React/AG Grid libraries and domain CLIs paired with AI skills, and taught full-stack Next.js workshops for backend engineers.",
+      "Built direct, stateless CLI tools over live code, showing simpler tooling matched or outperformed a heavier retrieval layer on accuracy, latency and token cost without extra infrastructure.",
+      "Replaced brittle config files with an immutable, versioned policy platform using shadow validation and serverless dispatch; built fail-closed verification guardrails and Rust/Thrift server-side queries.",
     ],
   },
   {

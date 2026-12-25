@@ -15,30 +15,32 @@ import Icon from "./Icon.astro";
       />
     </div>
     <div class="description">
-      <h3>Find out when to trust an AI agent</h3>
-      <p>When an agent fails a benchmark, how do you know whether the model failed or the test did?</p>
+      <h3>Make AI-native engineering repeatable</h3>
       <p>
-        On contract at Meta, I built a code-proven knowledge graph and compared graph-backed RAG against
-        direct, stateless tool access on real network planning tasks, auditing failures back to source records
-        to separate retrieval gaps from stale answer keys.
+        Handing engineers an AI coding assistant doesn’t speed up delivery by itself. The leverage comes from
+        the tooling, evaluations and standards wrapped around it.
+      </p>
+      <p>
+        On contract at Meta, I measured coding-agent reliability across repeated trials to set team standards,
+        built reusable UI libraries and domain CLIs paired with agent skills, and ran workshops helping
+        backend engineers ship full-stack with Next.js.
       </p>
       <details>
-        <summary>How I architect reliable agents <Icon name="plus" size={17} /></summary>
+        <summary>How I build AI-native workflows <Icon name="plus" size={17} /></summary>
         <p>
-          I treat LLMs as non-deterministic components inside deterministic systems: benchmarking graph
-          retrieval against direct server-side queries on accuracy, latency and token cost before committing
-          an organization to heavy RAG infrastructure.
+          I pair reusable platforms with the skills and CLI tools agents need to use them well. When teams
+          consider heavy retrieval stacks, I test direct, stateless access to live code and tools first,
+          keeping the simpler architecture whenever it matches or beats accuracy, latency and token cost.
         </p>
         <p>
-          For autonomous workflows, I build read-only verification guardrails first, testing that an agent
-          abstains and escalates whenever upstream snapshots shift mid-check or lack authoritative ground
-          truth.
+          Before automating changes, I put deterministic checks and human-review handoffs around the workflow
+          so agents verify against live state and stop when the evidence falls short.
         </p>
       </details>
     </div>
   </article>
   <article class="case">
-    <h3>Scale products to commercial outcomes</h3>
+    <h3>Ship products that drive revenue</h3>
     <p>
       As Director of Product Development at CostCertified (YC S21), I led Product, Design and Engineering as
       subscription revenue grew <strong>600%</strong> and payment processing fees fell <strong>50%</strong>.
@@ -47,16 +49,16 @@ import Icon from "./Icon.astro";
     </p>
   </article>
   <article class="case">
-    <h3>Modernize mission-critical platforms</h3>
+    <h3>Modernize core production platforms</h3>
     <p>
       At ENMAX, I owned architecture for Calgary’s smart metering streaming platform and web properties
       handling <strong>$300M in annual transactions</strong>, and migrated <strong>50 TB</strong> of data to serverless
-      Azure Data Lake. At Meta, I architected an immutable, versioned policy source-of-truth platform with shadow
-      validation and serverless dispatch.
+      Azure Data Lake. At Meta, I replaced brittle config files with an immutable, versioned policy platform using
+      shadow validation and serverless dispatch, and built Rust/Thrift server-side queries over multi-gigabyte snapshots.
     </p>
   </article>
   <article class="case">
-    <h3>Raise organizational velocity</h3>
+    <h3>Improve delivery speed and business outcomes</h3>
     <p>
       At Cymax, I led enterprise generative AI adoption and moved engineering to <strong
         >daily releases</strong
