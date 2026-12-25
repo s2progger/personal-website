@@ -1,10 +1,148 @@
 ---
-import GithubProjects from "../components/GithubProjects.astro";
-import LandingHero from "../components/LandingHero.astro";
+import About from "../components/About.astro";
+import Footer from "../components/Footer.astro";
+import Work from "../components/Work.astro";
+import Header from "../components/Header.astro";
+import Icon from "../components/Icon.astro";
+import Landscape from "../components/Landscape.astro";
+import Socials from "../components/Socials.astro";
 import Layout from "../layouts/Layout.astro";
 ---
 
-<Layout>
-  <LandingHero />
-  <GithubProjects />
+<Layout
+  title="Simon Twogood | Principal AI Architect & Engineering Leader"
+  description="Simon Twogood is a Calgary-based Principal AI systems architect, engineering leader, and founder of Antrica Labs. AI-native engineering, evaluations, distributed platforms, and technical advisory."
+>
+  <a href="#work" class="skip">Skip to work</a>
+  <main>
+    <div class="cover" id="top">
+      <Header />
+      <section class="wrap intro" aria-label="Introduction">
+        <h1>AI architect &amp;<br />engineering leader<span>.</span></h1>
+        <p>
+          I build AI-native engineering workflows and lead the teams that put them into production, pairing
+          practical tooling with clear standards and human review.
+        </p>
+        <div class="actions">
+          <a class="button" href="#work">View work <Icon name="down" size={18} /></a>
+          <Socials />
+        </div>
+      </section>
+      <Landscape />
+    </div>
+    <Work />
+    <About />
+  </main>
+  <Footer />
 </Layout>
+<style>
+  .skip {
+    position: fixed;
+    left: 10px;
+    top: -6rem;
+    background: white;
+    padding: 0.75rem;
+    z-index: 10;
+  }
+  .skip:focus {
+    top: 10px;
+  }
+  .cover {
+    isolation: isolate;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: clamp(45rem, 100svh, 72rem);
+    overflow: clip;
+  }
+  .intro {
+    margin-block: auto;
+    padding-block: 3rem 11vh;
+    position: relative;
+  }
+  h1 {
+    font-size: clamp(4rem, min(6.9vw, 11.4vh), 8.5rem);
+    line-height: 1.015;
+    font-weight: 555;
+    letter-spacing: -0.04em;
+    margin-left: -0.055em;
+  }
+  h1 span {
+    color: var(--blue);
+  }
+  p {
+    max-width: min(23em, 37vw);
+    margin-block: 1.65rem 2.125rem;
+    font-size: clamp(1.125rem, 1.45vw, 1.4rem);
+    line-height: 1.52;
+    letter-spacing: -0.021em;
+    color: var(--muted);
+    text-wrap: pretty;
+  }
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 1.85rem;
+  }
+  .actions .button {
+    background: var(--blue);
+    min-height: 3.3rem;
+    gap: 1.125rem;
+    padding: 0 1.55rem;
+  }
+  .actions .button:hover {
+    background: var(--ink);
+  }
+  @media (max-width: 960px) {
+    h1 {
+      font-size: 7.2vw;
+    }
+    p {
+      max-width: 44vw;
+      font-size: 1.08rem;
+    }
+  }
+  @media (min-width: 721px) and (max-aspect-ratio: 1/1) {
+    .cover {
+      min-height: clamp(47rem, 100svh, 85rem);
+    }
+    .intro {
+      padding-block: 4.5rem 0;
+      margin-top: 0;
+      margin-bottom: 40svh;
+    }
+    h1 {
+      font-size: 9.2vw;
+    }
+    p {
+      max-width: 26em;
+    }
+  }
+  @media (max-width: 720px) {
+    .cover {
+      min-height: max(44rem, 100svh);
+    }
+    .intro {
+      padding-block: clamp(2.2rem, 6svh, 5rem) 0;
+      margin-top: 0;
+      margin-bottom: clamp(16rem, 38svh, 31rem);
+    }
+    h1 {
+      font-size: clamp(2rem, 10.25vw, 4.875rem);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+    }
+    p {
+      font-size: clamp(1.025rem, 3.2vw, 1.2rem);
+      max-width: 27em;
+      margin-block: 1.25rem 1.5rem;
+    }
+    .actions {
+      gap: 1.5rem;
+    }
+    .actions .button {
+      min-height: 3rem;
+      padding: 0 1.35rem;
+    }
+  }
+</style>

@@ -1,554 +1,311 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import { FULL_CONTACT_KEY, RESUME_CONTACT_EMAIL, RESUME_CONTACT_PHONE } from "astro:env/server";
-
-export const prerender = false;
-
-const key = Astro.url.searchParams.get("key");
+import Icon from "../components/Icon.astro";
+import { experience, links } from "../lib/profile";
 ---
 
-<Layout>
-  <main class="resume print:bg-paper mt-5 hyphens-manual text-space-cadet print:m-0 print:py-5">
-    {/* Page */}
-    <div
-      class="page mx-auto max-w-2xl rounded-lg bg-primary p-10 md:h-letter md:max-w-letter lg:p-16 print:max-w-letter print:bg-white print:p-5"
-    >
-      <header class="mb-8 flex items-center align-middle md:mb-11">
-        <div class="initials-container mr-3 bg-space-cadet-250 font-bold leading-none text-primary print:hidden">
-          <div class="initial text-center">S</div>
-          <div class="initial text-center">2</div>
-        </div>
-        <svg
-          width="1em"
-          height="1em"
-          viewBox="0 0 256 256"
-          class="mr-2 hidden size-8 print:block"
-          data-icon="ph:wave-triangle-duotone"
-        >
-          <symbol id="ai:ph:wave-triangle-duotone">
-            <g fill="currentColor">
-              <path d="m76 56l52 72H24Zm156 72H128l52 72Z" opacity=".2"></path>
-              <path
-                d="m238.48 132.68l-52 72a8 8 0 0 1-13 0L76 69.66l-45.51 63a8 8 0 1 1-13-9.36l52-72a8 8 0 0 1 13 0l97.51 135l45.51-63a8 8 0 1 1 13 9.36Z"
-              ></path>
-            </g>
-          </symbol>
-          <use xlink:href="#ai:ph:wave-triangle-duotone"></use>
-        </svg>
-        <h1 class="text-3xl font-semibold">Simon Twogood</h1>
-      </header>
-      {/* end Name */}
-
-      {/* Column */}
-      <div class="col-gap-md col-fill-auto md:h-letter-col md:col-count-2 print:h-letter-col print:col-count-2">
-        <section class="mt-8 first:mt-0">
-          {/* To keep in the same column */}
-          <div class="break-inside-avoid">
-            <h2 class="mb-4 font-bold uppercase tracking-widest text-space-cadet-250 print:font-normal">
-              Executive Summary
-            </h2>
-
-            <section class="mb-4.5 text-sm break-inside-avoid">
-              <p>
-                Visionary Engineering Leader with over 20 years of experience reinventing software development practices
-                and driving innovation across diverse industries. Recently focused on pioneering the future of
-                engineering through Agentic AI and Large Language Models (LLMs). Proven track record of embedding
-                intelligent systems into mission-critical enterprise applications. Expert in full-stack architecture,
-                cloud infrastructure, and building high-performance engineering cultures.
-              </p>
-            </section>
-
-            <section class="mb-4.5 break-inside-avoid">
-              <header>
-                <h3 class="text-base font-semibold leading-snug text-space-cadet-600">Full Stack Software Developer</h3>
-                <p class="text-sm leading-normal text-space-cadet-250">Since 2004</p>
-              </header>
-            </section>
-          </div>
-
-          <section class="mb-4.5 break-inside-avoid">
-            <header>
-              <h3 class="text-base font-semibold leading-snug text-space-cadet-600">Engineering Manager</h3>
-              <p class="text-sm leading-normal text-space-cadet-250">Since 2018</p>
-            </header>
-          </section>
-        </section>
-
-        <section class="mt-8 first:mt-0">
-          <section class="mb-4.5 break-inside-avoid">
-            <header>
-              <h3 class="font-bold uppercase tracking-widest text-space-cadet-250 print:font-normal">Skills</h3>
-            </header>
-            <div class="my-3.2 last:pb-1.5">
-              <ul class="text-md -mb-1.6 -mr-1.6 flex flex-wrap leading-relaxed">
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  Agentic AI
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  LLM
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  Gen AI
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  Python
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  Rust
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  TypeScript
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  Flow
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  React
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  Node
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  SQL
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  NoSQL
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  GraphQL
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  REST
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  AWS
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  Azure
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  PostgreSQL
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  JavaScript
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  Java
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  Kotlin
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  C#
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  Scrum
-                </li>
-                <li class="print:prnt-box mb-1.6 mr-1.6 bg-skill px-2.5 text-sm text-secondary hover:bg-indigo-100">
-                  Product Management
-                </li>
-              </ul>
-            </div>
-          </section>
-        </section>
-
-        <section class="mt-8 first:mt-0">
-          {/* To keep in the same column */}
-          <div class="break-inside-avoid">
-            <h2 class="mb-4 font-bold uppercase tracking-widest text-space-cadet-250 print:font-normal">Projects</h2>
-
-            <section class="mb-4.5 break-inside-avoid">
-              <header>
-                <h3 class="font-semibold leading-snug text-space-cadet-700">
-                  <a
-                    href="https://github.com/s2progger/kt-data-flow"
-                    class="group flex items-center hover:text-fuchsia-900 hover:underline"
-                  >
-                    <span class="mr-2">Kt Data Flow</span>
-                    <svg viewBox="0 0 24 24" fill="currentColor" class="size-4">
-                      <path
-                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
-                      ></path>
-                    </svg>
-                  </a>
-                </h3>
-              </header>
-              <p class="mt-2.1 text-sm leading-normal">Database Copying Utility written in Kotlin</p>
-            </section>
-          </div>
-
-          <section class="mb-4.5 break-inside-avoid">
-            <header>
-              <h3 class="font-semibold leading-snug text-space-cadet-700">
-                <a
-                  href="https://github.com/antrica-labs/og-liability-tracker"
-                  class="group flex items-center hover:text-fuchsia-900 hover:underline"
-                >
-                  <span class="mr-2">O&G Liability Tracker</span>
-                  <svg viewBox="0 0 24 24" fill="currentColor" class="size-4">
-                    <path
-                      d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
-                    ></path>
-                  </svg>
-                </a>
-              </h3>
-            </header>
-            <p class="mt-2.1 text-sm leading-normal">
-              A React.js and JVM based liability management tool to help Canadian oil and gas companies track their LMR
-              ratings and forecast future ratios.
-            </p>
-          </section>
-        </section>
-
-        <section class="mt-8 first:mt-0">
-          {/* To keep in the same column */}
-          <div class="break-inside-avoid">
-            <h2 class="mb-4 font-bold uppercase tracking-widest text-space-cadet-250 print:font-normal">Education</h2>
-
-            <section class="mb-4.5 break-inside-avoid">
-              <header>
-                <h3 class="font-semibold leading-snug text-space-cadet-700">University of Calgary</h3>
-                <p class="text-sm leading-normal text-space-cadet-650">Bachelor of Science, Computer Science</p>
-              </header>
-            </section>
-          </div>
-
-          <section class="mb-4.5 break-inside-avoid">
-            <header>
-              <p class="text-sm leading-normal text-space-cadet-650">
-                Microsoft Certified Azure Data Engineer Associate
-              </p>
-              <p class="text-sm leading-normal text-space-cadet-650">FrontLine Leadership 2.0 (neuroSHIFT)</p>
-            </header>
-          </section>
-        </section>
-
-        <section class="mt-8 first:mt-0">
-          {/* To keep in the same column */}
-          <div class="break-inside-avoid">
-            <h2 class="mb-4 font-bold uppercase tracking-widest text-space-cadet-250 print:font-normal">Contact</h2>
-
-            <section class="mb-4 break-inside-avoid">
-              <ul class="list-inside">
-                <li class="flex text-sm leading-normal text-space-cadet-700">
-                  <span>Calgary, Alberta 🇨🇦</span>
-                </li>
-                <li class="mt-4 leading-normal text-space-cadet-700 md:text-base">
-                  <a
-                    href="https://linkedin.com/in/simon-twogood"
-                    class="flex items-center space-x-2 align-baseline text-sm hover:text-fuchsia-900 hover:underline"
-                  >
-                    <svg viewBox="0 0 24 24" fill="currentColor" class="size-4">
-                      <path
-                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
-                      ></path>
-                    </svg>
-                    <span>https://linkedin.com/in/simon-twogood</span>
-                  </a>
-                </li>
-                <li class="mt-2 leading-normal text-space-cadet-700 md:text-base">
-                  <a
-                    href="https://github.com/s2progger"
-                    class="flex items-center space-x-2 align-baseline text-sm hover:text-fuchsia-900 hover:underline"
-                  >
-                    <svg viewBox="0 0 24 24" fill="currentColor" class="size-4">
-                      <path
-                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
-                      ></path>
-                    </svg>
-                    <span>https://github.com/s2progger</span>
-                  </a>
-                </li>
-                {
-                  key && key === FULL_CONTACT_KEY && (
-                    <>
-                      <li class="mt-2 leading-normal text-space-cadet-700 md:text-base">
-                        <a href=`mailto:${RESUME_CONTACT_EMAIL}` class="flex items-center space-x-2 align-baseline text-sm hover:text-fuchsia-900 hover:underline">
-                          <svg viewBox="0 0 24 24" fill="currentColor" class="size-4">
-                            <path d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l10 8.104 10-8.104v11.817h-20z"/>
-                          </svg>
-                          <span>{RESUME_CONTACT_EMAIL}</span>
-                        </a>
-                      </li>
-                      <li class="mt-2 text-sm leading-normal text-space-cadet-700 md:text-base">
-                        <a href=`tel:${RESUME_CONTACT_PHONE}` class="flex items-center space-x-2 align-baseline text-sm hover:text-fuchsia-900 hover:underline">
-                          <svg viewBox="0 0 24 24" fill="currentColor" class="size-4">
-                            <path d="M20 22.621l-3.521-6.795c-.008.004-1.974.97-2.064 1.011-2.24 1.086-6.799-7.82-4.609-8.994l2.083-1.026-3.493-6.817-2.106 1.039c-7.202 3.755 4.233 25.982 11.6 22.615.121-.055 2.102-1.029 2.11-1.033z"/>
-                          </svg>
-                          <span>{RESUME_CONTACT_PHONE}</span>
-                        </a>
-                      </li>
-                    </>
-                  )
-                }
-              </ul>
-            </section>
-          </div>
-        </section>
-
-        <section class="mt-8 first:mt-0">
-          {/* To keep in the same column */}
-          <div class="break-inside-avoid">
-            <h2 class="mb-4 font-bold uppercase tracking-widest text-space-cadet-250 print:font-normal">Recent Job Highlights</h2>
-
-            <section class="break-inside-avoid">
-              <header>
-                <div class="mb-2 flex justify-between align-baseline">
-                  <h3 class="font-semibold leading-snug text-space-cadet-650">Meta</h3>
-                  <span class="date-range text-sm text-space-cadet-250">March 2024 - Present</span>
-                </div>
-              </header>
-              <div>
-                <ul class="-ml-0.5 flex flex-wrap text-sm leading-relaxed">
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Agentic AI</li>
-                   <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">LLM</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">React</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Python</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Rust</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">GraphQL</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">GIS</li>
-                </ul>
-              </div>
-              <div>
-                <h4 class="mt-2 text-sm2 font-semibold leading-normal text-space-cadet-650">
-                  Software Engineer (Contract)
-                </h4>
-                <ul class="text-sm">
-                   <li class="leading-normal">
-                    Architecting mission-critical geospatial platforms for Meta's global fiber optic network. Advancing the integration of cutting edge AI technologies, including Agentic AI, Model Context Protocol (MCP), and Skills to create bespoke solutions that automate complex development workflows, accelerating feature delivery and performance optimization for large-scale React/GraphQL applications.
-                  </li>
-                </ul>
-              </div>
-            </section>
-
-            <section class="mt-10 break-inside-avoid">
-              <header>
-                <div class="mb-2 flex justify-between align-baseline">
-                  <h3 class="font-semibold leading-snug text-space-cadet-650">Cymax Technology Group</h3>
-                  <span class="date-range text-sm text-space-cadet-250">June 2023 - March 2024</span>
-                </div>
-              </header>
-              <div>
-                <ul class="-ml-0.5 flex flex-wrap text-sm leading-relaxed">
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">C#</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">TypeScript</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">React</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Azure</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Gen AI</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Serverless</li>
-                </ul>
-              </div>
-              <div>
-                <h4 class="mt-2 text-sm2 font-semibold leading-normal text-space-cadet-650">Engineering Manager</h4>
-                <ul class="text-sm">
-                  <li class="leading-normal">
-                    Revolutionized developer productivity by designing and implementing AI-driven workflow
-                    automations and leading the enterprise adoption of Generative AI tools. Transformed engineering
-                    culture with Trunk Based Development and automated Azure CI/CD pipelines, slashing deployment
-                    times and achieving daily release cycles.
-                  </li>
-                </ul>
-              </div>
-            </section>
-
-            <section class="mt-10 break-inside-avoid">
-              <header>
-                <div class="mb-2 flex justify-between align-baseline">
-                  <h3 class="font-semibold leading-snug text-space-cadet-700">CostCertified (YCombinator S21)</h3>
-                  <span class="date-range text-sm text-space-cadet-250">Oct 2021 - June 2023</span>
-                </div>
-              </header>
-              <div>
-                <ul class="-ml-0.5 flex flex-wrap text-sm leading-relaxed">
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">SaaS</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Node</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Vue</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">JavaScript</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">PHP</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Docker</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">GraphQL</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">AWS</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">RDS</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">SQS</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Lambda</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">AppSync</li>
-                </ul>
-              </div>
-              <div>
-                <h4 class="mt-2 text-sm2 font-semibold leading-normal text-space-cadet-650">
-                  Director, Product Development
-                </h4>
-
-                <ul class="text-sm">
-                  <li class="leading-normal">
-                    Spearheaded a cross-functional engineering department (Product, UX, Dev) to implement Product Led Growth strategies. Achieved a 600% increase in subscription revenue and a 50% reduction in processing fees through strategic infrastructure re-architecture and partnerships.
-                  </li>
-                </ul>
-              </div>
-              <div>
-                <h4 class="mt-2 text-sm2 font-semibold leading-normal text-space-cadet-650">
-                  Senior Lead Full Stack Developer
-                </h4>
-
-                <ul class="text-sm">
-                  <li class="leading-normal">
-                    Transformed construction estimation by building a novel "shoppable" cost engine. Architected a multi-merchant payment platform from ground up, securing $5 million in annualized payment volume within the first year.
-                  </li>
-                </ul>
-              </div>
-            </section>
-
-            <section class="mt-10 break-inside-avoid">
-              <header>
-                <div class="mb-2 flex justify-between align-baseline">
-                  <h3 class="font-semibold leading-snug text-space-cadet-700">ENMAX Corporation</h3>
-                  <span class="date-range text-sm text-space-cadet-250">2018 - Oct 2021</span>
-                </div>
-              </header>
-              <div>
-                <ul class="-ml-0.5 flex flex-wrap text-sm leading-relaxed">
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Azure</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Databricks</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Data Lake</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Streaming</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Serverless</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Azure SQL</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">React</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">JavaScript</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">Python</li>
-                  <li class="print:prnt-box m-0.5 bg-skill px-2 text-secondary hover:bg-indigo-100">C#</li>
-                </ul>
-              </div>
-              <div>
-                <h4 class="mt-2 text-sm2 font-semibold leading-normal text-space-cadet-650">
-                  Manager, Enterprise Data & Digital Innovations
-                </h4>
-
-                <ul class="text-sm">
-                  <li class="leading-normal">
-                    Led enterprise digital transformation, including the architectural design of Calgary&apos;s Advanced Metering Infrastructure and revenue-generating web properties handling $300M in annual transactions. Championed a serverless cloud strategy, migrating 50TB of data to a modern Azure Data Lake warehousing solution.
-                  </li>
-                </ul>
-              </div>
-            </section>
-
-            <!-- Leave the following section in the document, but hide it rendering -->
-            <div class="hidden">
-              <section class="mt-8 break-inside-avoid">
-                <div class="grid grid-cols-3 items-baseline space-y-2">
-                  <div class="text-left text-sm font-semibold leading-snug text-space-cadet-700">Spyglass</div>
-                  <div class="text-left text-sm">Analytic Insights Lead</div>
-                  <div class="date-range text-resume-mono text-right text-sm text-space-cadet-250">2013 - 2018</div>
-                </div>
-                <div class="grid grid-cols-3 items-baseline space-y-2">
-                  <div class="text-left text-sm font-semibold text-space-cadet-700">Penn West</div>
-                  <div class="text-left text-sm">Software Developer</div>
-                  <div class="date-range text-resume-mono text-right text-sm text-space-cadet-250">2011 - 2013</div>
-                </div>
-                <div class="grid grid-cols-3 items-baseline space-y-2">
-                  <div class="text-left text-sm font-semibold text-space-cadet-700">Siconix Inc.</div>
-                  <div class="text-left text-sm">Software Developer</div>
-                  <div class="date-range text-resume-mono text-mono text-right text-sm text-space-cadet-250">
-                    2007 - 2011
-                  </div>
-                </div>
-                <div class="grid grid-cols-3 items-baseline space-y-2">
-                  <div class="text-left text-sm font-semibold text-space-cadet-700">Warp Internet Labs</div>
-                  <div class="text-left text-sm">Web Developer</div>
-                  <div class="date-range text-right text-sm text-space-cadet-250">2004 - 2007</div>
-                </div>
-              </section>
-            </div>
-          </div>
-        </section>
+<Layout
+  title="Simon Twogood | Résumé"
+  description="Principal AI systems architect and engineering leader in Calgary. Experience at Meta (contract), Antrica Labs, Cymax, CostCertified (YC S21), and ENMAX."
+>
+  <nav aria-label="Résumé">
+    <a href="/" class="text-link"><Icon name="back" size={18} /> <span>Home</span></a>
+    <button class="text-link" id="print" hidden><Icon name="print" size={18} /> Print</button>
+    <a class="button" href={links.resume} download><Icon name="download" size={17} /> Download PDF</a>
+  </nav>
+  <main>
+    <header>
+      <div>
+        <h1><img src="/mark.svg" width="40" height="40" alt="" />Simon Twogood</h1>
+        <p>Principal AI architect &amp; engineering leader <span>·</span> Calgary, Alberta</p>
       </div>
-      {/* end Column */}
-    </div>
-    {/* end Page */}
+      <address>
+        <a href={links.linkedin}>linkedin.com/in/simon-twogood</a>
+        <a href={links.github}>github.com/s2progger</a>
+        <a href={Astro.site}>simontwogood.dev</a>
+      </address>
+    </header>
+    <p class="summary">
+      I’ve built production software for 20+ years, from payment platforms to AI-native engineering workflows
+      and tools. As a director, I’ve led product, design, and engineering teams from strategy through
+      delivery.
+    </p>
+    <section>
+      <h2>Experience</h2>
+      {
+        experience.map(({ company, start, end, role, work }) => (
+          <article>
+            <div class="row">
+              <h3>{company}</h3>
+              <p class="date">
+                {start} – {end}
+              </p>
+            </div>
+            <p class="role">{role}</p>
+            <ul>
+              {work.map((item) => (
+                <li>{item}</li>
+              ))}
+            </ul>
+          </article>
+        ))
+      }
+      <p class="earlier">
+        <b>Earlier roles</b>
+        <span>·</span> As Analytic Insights Lead at Spyglass (2013–2018), I led IT strategy for $500M+ in M&amp;A,
+        cut licensing costs by 60%, and built a model that helped recover a $14M regulatory deposit. I previously
+        developed software at Penn West (2011–2013), Siconix (2007–2011), and Warp Internet Labs (2004–2007).
+      </p>
+      <p class="earlier projects">
+        <b>Antrica Labs</b>
+        <span>·</span> President (<a href={links.antrica}>antricalabs.com</a>): advisory &amp; live SaaS,{" "}
+        <a href={links.postline}>Postline</a> and <a href={links.lowdeck}>Lowdeck</a>
+      </p>
+    </section>
+    <section>
+      <h2>Skills &amp; education</h2>
+      <p>
+        <b>AI systems</b>
+        <span>·</span> AI-native engineering, agent skills, evaluations, guardrails, CLI &amp; MCP tool design
+      </p>
+      <p>
+        <b>Engineering</b>
+        <span>·</span> Python, TypeScript, Rust, React/Next.js, GraphQL, RPC, PostGIS, SQL, AWS, Azure, Cloudflare
+      </p>
+      <p>
+        <b>Leadership &amp; education</b>
+        <span>·</span> Technical/AI strategy <span>·</span> BSc, Computer Science, University of Calgary
+      </p>
+    </section>
   </main>
 </Layout>
-
+<script>
+  const button = document.querySelector<HTMLButtonElement>("#print")!;
+  button.hidden = false;
+  button.addEventListener("click", () => window.print());
+</script>
 <style>
-  @screen print {
-    @page {
+  nav,
+  main {
+    width: min(100%, 59rem);
+    margin-inline: auto;
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    font-size: 0.95rem;
+    gap: 1.8rem;
+    padding: 1.75rem 1rem;
+  }
+  nav a:first-child {
+    margin-right: auto;
+  }
+  #print[hidden] {
+    display: none;
+  }
+  main {
+    background: white;
+    font-size: 1rem;
+    line-height: 1.48;
+    letter-spacing: -0.008em;
+    padding: clamp(1.4rem, 5vw, 4rem);
+    margin-bottom: 5rem;
+    box-shadow: 0 9px 38px #12245b0c;
+  }
+  header,
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1em;
+  }
+  header {
+    align-items: center;
+    padding-bottom: 1.25em;
+    border-bottom: 1.5px solid var(--ink);
+    margin-bottom: 1.25em;
+  }
+  header p {
+    font-size: 1.08em;
+    color: var(--muted);
+    margin-top: 0.25em;
+  }
+  h1 {
+    font-weight: 640;
+    font-size: 2.65em;
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+    display: flex;
+    align-items: center;
+    gap: 0.3em;
+  }
+  h1 img {
+    width: 0.94em;
+    height: auto;
+  }
+  address {
+    display: grid;
+    font-size: 0.9em;
+    font-style: normal;
+    text-align: right;
+    justify-items: end;
+  }
+  a:not(.button):hover {
+    color: var(--blue);
+    text-decoration: underline;
+  }
+  h2 {
+    color: #163ecb;
+    font-size: 0.95em;
+    line-height: 1.35;
+    font-weight: 660;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    border-bottom: 1px solid #bac4da;
+    padding-bottom: 0.4em;
+    margin: 1.9em 0 0.9em;
+  }
+  h3 {
+    font-size: 1.23em;
+    line-height: 1.22;
+    letter-spacing: -0.025em;
+    font-weight: 680;
+  }
+  .date {
+    font: 0.86em var(--mono);
+    color: var(--muted);
+    flex-shrink: 0;
+  }
+  .role {
+    margin-top: 0.15em;
+    font-weight: 570;
+  }
+  ul {
+    padding-left: 1.15em;
+    margin-top: 0.45em;
+  }
+  li::marker {
+    color: #163ecb;
+  }
+  li + li,
+  p + p {
+    margin-top: 0.38em;
+  }
+  article + article,
+  .earlier {
+    margin-top: 1.3em;
+  }
+  .earlier {
+    color: var(--muted);
+    font-size: 0.92em;
+  }
+  span {
+    margin-inline: 0.15em;
+  }
+  b,
+  .projects a {
+    font-weight: 650;
+  }
+  .projects a {
+    color: #163ecb;
+    text-decoration: underline;
+  }
+  .earlier + .projects {
+    margin-top: 0.45em;
+  }
+  @media screen and (max-width: 720px) {
+    header {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+    address {
+      justify-items: start;
+      text-align: left;
+      line-height: 1.8;
+    }
+    nav {
+      gap: 1.15rem;
+      padding-block: 1.1rem;
+      font-size: 0.875rem;
+    }
+    nav .button {
+      padding: 0 0.9rem;
+      min-height: 2.7rem;
+      gap: 0.45rem;
+    }
+    main {
+      font-size: 0.97rem;
       margin: 0;
     }
-
-    body {
-      -webkit-print-color-adjust: exact !important;
-      print-color-adjust: exact !important;
-      color: black !important;
+    h1 {
+      font-size: clamp(1.75rem, 7.2vw, 2.4rem);
     }
-
-    h1,
-    h2,
-    h3,
-    p,
-    li {
-      color: black !important;
+    .row {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 0.4rem;
     }
-
-    html {
-      font-size: 12.288px !important;
+    .role {
+      margin-top: 0.45em;
     }
-  }
-
-  html {
-    font-size: 13.176471px;
-  }
-
-  /* For Letter size */
-
-  @screen sm {
-    html {
-      font-size: calc(13.176471px + (16 - 13.176471) * (100vw - 640px) / (833 - 640));
-    }
-  }
-
-  @screen md {
-    html {
-      font-size: calc(12.288px + (16 - 12.288) * (100vw - 833px) / (1079.5 - 833));
-    }
-  }
-
-  /* For A4 size */
-
-  /* @screen sm {
-      html {
-        font-size: calc( 13.176471px + (16 - 13.176471) * (100vw - 640px) / (811 - 640) );
+    @media (max-width: 375px) {
+      nav {
+        gap: 0.9rem;
+      }
+      nav .text-link :global(svg) {
+        display: none;
       }
     }
-
-    @screen md {
-      html {
-        font-size: calc( 12.288px + (16 - 12.288) * (100vw - 811px) / (1051 - 811) );
-      }
-    } */
-
-  @screen lg {
-    html {
-      font-size: 16px;
+  }
+  @page {
+    size: Letter portrait;
+    margin: 0.43in 0.5in;
+  }
+  @media print {
+    :global(:root),
+    :global(body) {
+      background: white;
+      color: #121418;
+      print-color-adjust: exact;
     }
-  }
-
-  body .icon-parent::before {
-    content: "A";
-    width: 0;
-    visibility: hidden;
-    display: inline-block;
-  }
-
-  body .initials-container {
-    min-width: 2.31rem;
-    padding-bottom: 0.6875rem;
-    padding-top: 0.6875rem;
-  }
-
-  body .resume {
-    font-family: "Fira Sans", sans-serif;
-  }
-
-  body .date-range {
-    font-family: "Fira Mono", monospace;
+    nav {
+      display: none;
+    }
+    main {
+      padding: 0;
+      margin: 0;
+      width: auto;
+      box-shadow: none;
+      font-size: 10.15pt;
+      line-height: 1.435;
+    }
+    header {
+      padding-bottom: 0.86em;
+      margin-bottom: 0.86em;
+    }
+    h2 {
+      font-size: 0.9em;
+      margin: 1.5em 0 0.8em;
+      padding-bottom: 0.32em;
+    }
+    .role {
+      margin-top: 0.1em;
+    }
+    article + article,
+    .earlier {
+      margin-top: 1.2em;
+    }
+    ul {
+      margin-top: 0.27em;
+    }
+    li + li,
+    p + p {
+      margin-top: 0.24em;
+    }
+    article,
+    header,
+    section:last-child {
+      break-inside: avoid;
+    }
   }
 </style>
