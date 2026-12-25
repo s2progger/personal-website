@@ -16,48 +16,54 @@ import Icon from "./Icon.astro";
     </div>
     <div class="description">
       <h3>Find out when to trust an AI agent</h3>
-      <p>When an agent fails a test, how do you know the test is right?</p>
+      <p>When an agent fails a benchmark, how do you know whether the model failed or the test did?</p>
       <p>
-        On contract at Meta, I traced answers to network planning questions back to the source records. Some
-        failures exposed gaps in the data the agent could retrieve. In others, the answer key itself was out
-        of date.
+        On contract at Meta, I built a code-proven knowledge graph and compared graph-backed RAG against
+        direct, stateless tool access on real network planning tasks, auditing failures back to source records
+        to separate retrieval gaps from stale answer keys.
       </p>
       <details>
-        <summary>How I evaluate agents <Icon name="plus" size={17} /></summary>
+        <summary>How I architect reliable agents <Icon name="plus" size={17} /></summary>
         <p>
-          I built a knowledge graph and compared two ways of answering the same questions. One used the graph
-          to find relevant context. The other let the agent query the underlying records directly. I measured
-          accuracy, response time and token use.
+          I treat LLMs as non-deterministic components inside deterministic systems: benchmarking graph
+          retrieval against direct server-side queries on accuracy, latency and token cost before committing
+          an organization to heavy RAG infrastructure.
         </p>
         <p>
-          I also test what happens when the evidence changes mid-task. If the source data changes during a
-          check, I want the agent to stop and flag it for review.
+          For autonomous workflows, I build read-only verification guardrails first, testing that an agent
+          abstains and escalates whenever upstream snapshots shift mid-check or lack authoritative ground
+          truth.
         </p>
       </details>
     </div>
   </article>
   <article class="case">
-    <h3>Turn business rules into software</h3>
+    <h3>Scale products to commercial outcomes</h3>
     <p>
-      At CostCertified, I built an estimating engine that let customers change a construction quote and see
-      the price update. The multi-merchant payments platform I built there reached <strong
-        >$5M in annualized payment volume</strong
-      > in its first year.
+      As Director of Product Development at CostCertified (YC S21), I led Product, Design and Engineering as
+      subscription revenue grew <strong>600%</strong> and payment processing fees fell <strong>50%</strong>.
+      Earlier as Senior Lead, I built its interactive estimating engine and a multi-merchant payments platform
+      reaching <strong>$5M in annualized volume</strong> in year one.
     </p>
   </article>
   <article class="case">
-    <h3>Modernize critical systems</h3>
+    <h3>Modernize mission-critical platforms</h3>
     <p>
-      At ENMAX, I led the architecture for Calgary’s smart metering infrastructure and web applications
-      handling <strong>$300M in annual transactions</strong>. I also migrated 50 TB of data to Azure Data
-      Lake.
+      At ENMAX, I owned architecture for Calgary’s smart metering streaming platform and web properties
+      handling <strong>$300M in annual transactions</strong>, and migrated <strong>50 TB</strong> of data to serverless
+      Azure Data Lake. At Meta, I architected an immutable, versioned policy source-of-truth platform with shadow
+      validation and serverless dispatch.
     </p>
   </article>
   <article class="case">
-    <h3>Lead engineering teams</h3>
+    <h3>Raise organizational velocity</h3>
     <p>
-      At Cymax, I moved the team to <strong>daily releases</strong> by automating deployments and changing how developers
-      merged their work. I also led the rollout of generative AI tools for developers.
+      At Cymax, I led enterprise generative AI adoption and moved engineering to <strong
+        >daily releases</strong
+      >
+      through trunk-based development and automated Azure CI/CD. Earlier as BI Manager at Spyglass, I led IT strategy
+      across <strong>$500M+ in M&amp;A</strong>, cut software licensing 60% and built a forecasting model that
+      recovered a <strong>$14M regulatory deposit</strong>.
     </p>
   </article>
 </section>

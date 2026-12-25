@@ -1,32 +1,34 @@
-# Applied AI for operational decisions
+# Production AI Systems & Technical Leadership
 
 ## The pitch
 
-> I build AI tools for people who have to make a decision and explain it. I connect agents to the records behind an answer, test them on real work, and design the handoff when the evidence runs out.
+> I architect production AI systems and lead engineering organizations where accuracy matters, connecting agents to authoritative records, testing them rigorously and designing fail-closed handoffs.
 
-Lead with the decision a team is trying to make. Which part can an agent take on? What evidence can someone check? Where should an expert step in? The strongest story combines the ability to answer these questions with a track record of building the underlying software and leading the team that delivers it.
+Lead with the rarest intersection in the 2027 market: **proven Director+ commercial and organizational leadership paired with fresh, hands-on Principal-scope execution in production Agentic AI and distributed systems.**
 
-## Where to compete
+Most leadership candidates haven’t shipped production systems since before LLMs reshaped engineering. Most AI engineers haven’t led Product, UX and Engineering through 600% revenue growth, owned $300M enterprise platforms or navigated M&A integrations. Bringing both together, backed by founder-level 0→1 shipping speed through Antrica Labs, creates immediate differentiation across executive, Principal IC and advisory conversations.
 
-**For a senior engineering role**, use “Applied AI Engineer | Agent evaluation, data tools and product engineering” as a profile headline. Target teams that own the product and the quality of its answers. Relevant titles include Senior Applied AI Engineer, Staff AI Product Engineer and Forward Deployed Engineer. Lead with recent hands-on work, then use the management experience to show you can take responsibility across a team.
+## Where to compete (Three High-Bar Lanes)
 
-**For consulting**, offer an evaluation of one workflow before a wider rollout. A good opening question is “Can you show me the last three times a person had to correct the agent?” Pick a decision with a known source of truth. Define a good answer with the domain expert, collect representative cases and compare the current system against a straightforward alternative. Deliver a repeatable test set, a breakdown of mistakes and one working improvement. Include cases where the agent should ask for help.
+**Explicit boundary:** Frontline Engineering Manager and Team Lead roles are out of scope. Every public surface, outreach message and résumé targets strictly one of three lanes:
 
-A concrete example from outside Meta would be an assistant that answers questions about a construction estimate. Let the pricing engine calculate the totals. Test whether the assistant uses the correct revision, distinguishes an option from an approved item, and points to the line that supports its answer. This is a possible demonstration, separate from current Postline features.
+1. **Executive Technical Leadership (Director+ only):** Director of Engineering, Head of AI Engineering, VP of Engineering, CTO. Lead with commercial outcomes (CostCertified YC S21, ENMAX, Spyglass) reinforced by current hands-on AI architecture and evaluation depth from Meta.
+2. **High-Compensation Principal / Staff+ IC:** Principal Software Engineer, Staff+ AI Systems Architect, Principal Full-Stack / Platform Engineer, Forward-Deployed Principal Engineer. Lead with recent hands-on architecture (agent evaluations, RAG vs. stateless tool benchmarks, fail-closed verification guardrails, immutable distributed policy systems and server-side query engineering), using executive background as proof of high autonomy and cross-functional alignment.
+3. **Principal Consulting & Fractional Leadership (via [Antrica Labs](https://antricalabs.com/)):** Target Seed–Series C startups, mid-market engineering teams and operations-heavy businesses with productized offers:
+   - **2-Week AI & Architecture Diagnostic Sprint** (audit one real workflow, establish ground-truth evals, deliver a repeatable test set and working improvement before wider rollout)
+   - **Embedded Principal Build** (4–12 week high-leverage architecture and production delivery)
+   - **Fractional CTO / Head of AI Retainer** (technical strategy, AI-native SDLC governance and architectural oversight)
 
 ## What makes the pitch credible
 
-- **Evaluating AI at Meta, on contract** — Start with how you caught stale expected answers by checking failures against source records. Walk through the choice between graph retrieval and direct queries. Explain how you compared accuracy, response time and token use while keeping internal details private.
-- **Product engineering at CostCertified** — Follow a customer from an interactive construction quote to payment. The payments platform reached $5M in annualized volume in its first year. This is payment volume, distinct from subscription revenue.
-- **Systems at ENMAX** — Discuss the architecture behind web applications handling $300M a year and the work of migrating 50 TB to Azure Data Lake.
-- **Leadership at Cymax** — Describe the changes to the development process and automated deployments that made daily releases possible.
+- **Principal-scope AI & distributed systems at Meta (Contract, 2024–Present):** Built a code-proven knowledge graph and compared graph-backed RAG against direct, stateless CLI tooling on real planning tasks, measuring accuracy, latency and token cost to inform org-wide AI direction. Audited failed evaluations back to source records to isolate retrieval gaps from stale answer keys, built fail-closed verification guardrails for autonomous remediation, and architected an immutable, versioned policy source-of-truth platform with shadow validation and serverless dispatch. _(Keep all internal names, operational data and unpublished internal measurements private.)_
+- **Executive product & commercial growth at CostCertified (YC S21):** Directed Product, Design and Engineering through a product-led growth shift delivering **600% subscription revenue growth** and **50% lower payment processing fees**. Earlier as Senior Lead, architected the interactive estimating engine and multi-merchant payments platform reaching **$5M in annualized payment volume** in year one.
+- **Enterprise cloud & data scale at ENMAX:** Owned architecture for Calgary’s smart metering streaming platform (Azure Databricks) and customer web applications handling **$300M in annual transactions**; migrated **50 TB** of on-prem workloads to serverless Azure Data Lake.
+- **Engineering velocity transformation at Cymax:** Led enterprise generative AI tool adoption and moved engineering to **daily production releases** via trunk-based development and automated Azure CI/CD.
+- **Commercial & IT strategy at Spyglass Resources:** As BI Manager, led IT strategy across **$500M+ in M&A**, cut specialized software licensing **60%**, and built a forecasting model that recovered a **$14M regulatory security deposit**.
 
-## When to show the independent projects
+## How `simontwogood.dev`, `antricalabs.com`, Postline & Lowdeck work together
 
-Show Postline and Lowdeck when someone wants to see how you design and build a product. Demonstrate the link between a map and an estimate or between axle calculations and a load diagram. Let professional work carry the claims about scale and business results.
-
-Give either project more prominence once you can show a result for someone using it. A contractor who comes back for every estimate, a measured reduction in quoting time or a dispatcher who catches an expensive error can make a strong case even before a sale. Those are examples of evidence to collect.
-
-## Hiring signals
-
-[OpenAI’s enterprise applied AI role](https://openai.com/careers/applied-ai-engineer-mid-market-enterprise-san-francisco/) pairs hands-on implementation and evaluation with advising customers. [Cohere’s agents and automation role](https://jobs.ashbyhq.com/cohere/3fe03041-347a-479f-8361-6b1f5f81338e) connects model behavior with interfaces for inspecting and recovering from mistakes. [Unify’s applied AI role](https://jobs.ashbyhq.com/unify/cf6a04a0-dd94-4345-aef2-168f38b50ae1/) asks for product ownership and tests built from actual customer tasks. These examples support positioning around the whole decision, from data access to the point of human review.
+- **`simontwogood.dev`** is the personal executive and principal engineering hub: quiet, authoritative, built around a selectable one-page US Letter résumé and direct proof of technical judgment.
+- **`antricalabs.com`** is the incorporated B2B consultancy and studio, hosting productized advisory offers, fractional CTO positioning, operations automation and live product showcases.
+- **Postline (`postline.build`) & Lowdeck (`lowdeck.antricalabs.com`)** are live, multi-tenant 3D/geospatial SaaS products built solo under Antrica Labs on modern edge infrastructure (Cloudflare Workers/R2, per-tenant Turso databases, Mapbox, Stripe). Present them transparently as proof of modern public-cloud fluency, complex domain modeling and AI-native 0→1 execution, while letting enterprise career history carry the claims about commercial scale.

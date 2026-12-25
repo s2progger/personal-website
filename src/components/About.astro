@@ -9,16 +9,21 @@ import { experience, links } from "../lib/profile";
     <h2>About me<span>.</span></h2>
     <div class="bio">
       <p>
-        I’m Simon Twogood, an engineer in Calgary, Canada. I started building software in 2004 and leading
-        engineering teams in 2018.
+        I’m Simon Twogood, a Calgary-based Principal AI systems architect, engineering leader and founder of
+        Antrica Labs. I’ve built production software since 2004 and led engineering, data and product
+        organizations since 2016.
       </p>
       <p>
-        At CostCertified, I led product, design and engineering as subscription revenue grew 600%. We cut
-        payment processing fees in half through infrastructure changes and partnerships.
+        Over the last three years on contract at Meta, I went deep hands-on in global network infrastructure,
+        architecting production agentic workflows, evaluation harnesses and distributed systems so my
+        technical judgment stays sharp at modern scale.
       </p>
       <p>
-        When I join a team, I ask to see a decision that took an expert too long to make. Sometimes the right
-        fix is an agent that can show its sources. Sometimes it’s a better map.
+        I partner with teams as a Director+ technical executive, Principal IC or fractional advisor through{
+          " "
+        }
+        <a class="text-link inline-link" href={links.antrica}>Antrica Labs</a>, turning non-deterministic AI
+        prototypes and legacy platforms into dependable, auditable software.
       </p>
     </div>
     <div class="history">
@@ -62,6 +67,11 @@ import { experience, links } from "../lib/profile";
   }
   .bio p + p {
     margin-top: 1.05em;
+  }
+  .inline-link {
+    display: inline;
+    color: var(--blue);
+    text-decoration: underline;
   }
   .position {
     display: grid;
