@@ -20,7 +20,7 @@ Introduce Simon Twogood as a Principal AI systems architect and Director-level e
 
 ## Positioning
 
-Simon architects production AI systems and leads engineering organizations where accuracy matters, combining Director+ commercial leadership (600% SaaS revenue growth at CostCertified, $300M web platform and 50 TB cloud migration at ENMAX, daily CI/CD and GenAI rollout at Cymax, $14M deposit recovery and $500M+ M&A at Spyglass) with hands-on Principal-scope AI evaluation, fail-closed verification guardrails and distributed systems at Meta (contract). Frontline Engineering Manager and Team Lead roles are explicitly out of scope. Postline and Lowdeck serve as live Antrica Labs demonstrations of multi-tenant 3D/geospatial product craft.
+Simon architects production AI systems and leads engineering organizations where accuracy matters, combining Director+ commercial leadership (600% SaaS revenue growth at CostCertified, web applications handling $300M in annual transactions and a 50 TB cloud migration at ENMAX, daily CI/CD and GenAI rollout at Cymax, $14M deposit recovery and $500M+ M&A at Spyglass) with hands-on Principal-scope AI evaluation, fail-closed verification guardrails and distributed systems at Meta (contract). Frontline Engineering Manager and Team Lead roles are explicitly out of scope. Postline and Lowdeck serve as live Antrica Labs demonstrations of multi-tenant 3D/geospatial product craft.
 
 ## Operating Context
 

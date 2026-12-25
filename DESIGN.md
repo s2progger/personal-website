@@ -117,7 +117,7 @@ Geist carries headings, prose and actions. Use Geist Mono for the location, cloc
 
 **The Display Rule.** Keep display tracking at −0.04em across the introduction, section headings, capability headings, closing invitation and résumé name.
 
-Size each heading fluidly. The introduction switches to a 2.35–4.875rem range on small screens. Keep the lead paragraph within 23em on desktop and project copy within 51ch.
+Size each heading fluidly. The introduction switches to a 2–4.875rem range on small screens. Keep the lead paragraph within 23em on desktop and project copy within 51ch.
 
 ## Layout
 

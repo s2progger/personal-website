@@ -22,7 +22,7 @@ export const experience = [
   },
   {
     company: "Cymax Technology Group",
-    role: "Software Engineering Manager",
+    role: "Engineering Manager",
     start: "Jun 2023",
     end: "Mar 2024",
     work: [
@@ -36,8 +36,8 @@ export const experience = [
     start: "Oct 2021",
     end: "Jun 2023",
     work: [
-      "Directed Product, Design and Engineering as subscription revenue grew 600%; cut payment processing fees 50% via architecture and partnerships.",
-      "Architected an interactive construction estimating engine and multi-merchant AWS payments platform reaching $5M annualized volume in year one.",
+      "Led product, design and engineering as subscription revenue grew 600%. Cut payment processing fees by 50% through infrastructure changes and partnerships.",
+      "Built an interactive estimating engine and a multi-merchant payments platform on AWS that reached $5M in annualized payment volume in its first year.",
     ],
   },
   {
@@ -46,7 +46,7 @@ export const experience = [
     start: "2018",
     end: "Oct 2021",
     work: [
-      "Led architecture for Calgary’s smart metering platform and web apps handling $300M/yr in transactions; migrated 50 TB to serverless Azure Data Lake.",
+      "Led architecture for Calgary’s smart metering platform and web apps handling $300M in annual transactions. Migrated 50 TB of data to Azure Data Lake.",
     ],
   },
 ];

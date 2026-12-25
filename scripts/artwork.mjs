@@ -29,7 +29,7 @@ await withPage({ reducedMotion: "reduce", viewport: { width: 1440, height: 900 }
     .brand { font-size:1.95rem }
     .brand img { width:2.6rem; height:auto }
     .cover nav,.actions,.intro p {display:none!important}
-    h1 { font-size:81px!important }
+    h1 { font-size:75px!important }
   `,
   });
   await page.evaluate(() => document.fonts.ready);

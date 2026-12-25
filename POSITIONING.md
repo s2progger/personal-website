@@ -2,11 +2,11 @@
 
 ## The pitch
 
-> I architect production AI systems and lead engineering organizations where accuracy matters, connecting agents to authoritative records, testing them rigorously and designing fail-closed handoffs.
+> I build AI systems and lead the teams that put them into production. I design agents that show their sources and ask for human review when the evidence falls short.
 
 Lead with the rarest intersection in the 2027 market: **proven Director+ commercial and organizational leadership paired with fresh, hands-on Principal-scope execution in production Agentic AI and distributed systems.**
 
-Most leadership candidates haven’t shipped production systems since before LLMs reshaped engineering. Most AI engineers haven’t led Product, UX and Engineering through 600% revenue growth, owned $300M enterprise platforms or navigated M&A integrations. Bringing both together, backed by founder-level 0→1 shipping speed through Antrica Labs, creates immediate differentiation across executive, Principal IC and advisory conversations.
+Most leadership candidates haven’t shipped production systems since before LLMs reshaped engineering. Most AI engineers haven’t led Product, UX and Engineering through 600% revenue growth, owned platforms handling $300M in annual transactions or navigated M&A integrations. Bringing both together, backed by founder-level 0→1 shipping speed through Antrica Labs, creates immediate differentiation across executive, Principal IC and advisory conversations.
 
 ## Where to compete (Three High-Bar Lanes)
 
@@ -25,7 +25,7 @@ Most leadership candidates haven’t shipped production systems since before LLM
 - **Executive product & commercial growth at CostCertified (YC S21):** Directed Product, Design and Engineering through a product-led growth shift delivering **600% subscription revenue growth** and **50% lower payment processing fees**. Earlier as Senior Lead, architected the interactive estimating engine and multi-merchant payments platform reaching **$5M in annualized payment volume** in year one.
 - **Enterprise cloud & data scale at ENMAX:** Owned architecture for Calgary’s smart metering streaming platform (Azure Databricks) and customer web applications handling **$300M in annual transactions**; migrated **50 TB** of on-prem workloads to serverless Azure Data Lake.
 - **Engineering velocity transformation at Cymax:** Led enterprise generative AI tool adoption and moved engineering to **daily production releases** via trunk-based development and automated Azure CI/CD.
-- **Commercial & IT strategy at Spyglass Resources:** As BI Manager, led IT strategy across **$500M+ in M&A**, cut specialized software licensing **60%**, and built a forecasting model that recovered a **$14M regulatory security deposit**.
+- **Commercial & IT strategy at Spyglass Resources:** As Analytic Insights Lead, led IT strategy across **$500M+ in M&A**, cut specialized software licensing **60%**, and built a forecasting model that recovered a **$14M regulatory security deposit**.
 
 ## How `simontwogood.dev`, `antricalabs.com`, Postline & Lowdeck work together
 
