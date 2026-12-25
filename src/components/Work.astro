@@ -1,0 +1,178 @@
+---
+import Icon from "./Icon.astro";
+---
+
+<section id="work" class="wrap">
+  <h2>What I do<span>.</span></h2>
+  <article class="feature">
+    <div class="globe">
+      <img
+        src="/work/globe.webp"
+        alt="Illustration of routes across the Atlantic"
+        width="900"
+        height="900"
+        loading="lazy"
+      />
+    </div>
+    <div class="description">
+      <h3>Find out when to trust an AI agent</h3>
+      <p>When an agent fails a test, how do you know the test is right?</p>
+      <p>
+        On contract at Meta, I traced answers to network planning questions back to the source records. Some
+        failures exposed gaps in the data the agent could retrieve. In others, the answer key itself was out
+        of date.
+      </p>
+      <details>
+        <summary>How I evaluate agents <Icon name="plus" size={17} /></summary>
+        <p>
+          I built a knowledge graph and compared two ways of answering the same questions. One used the graph
+          to find relevant context. The other let the agent query the underlying records directly. I measured
+          accuracy, response time and token use.
+        </p>
+        <p>
+          I also test what happens when the evidence changes mid-task. If the source data changes during a
+          check, I want the agent to stop and flag it for review.
+        </p>
+      </details>
+    </div>
+  </article>
+  <article class="case">
+    <h3>Turn business rules into software</h3>
+    <p>
+      At CostCertified, I built an estimating engine that let customers change a construction quote and see
+      the price update. The multi-merchant payments platform I built there reached <strong
+        >$5M in annualized payment volume</strong
+      > in its first year.
+    </p>
+  </article>
+  <article class="case">
+    <h3>Modernize critical systems</h3>
+    <p>
+      At ENMAX, I led the architecture for Calgary’s smart metering infrastructure and web applications
+      handling <strong>$300M in annual transactions</strong>. I also migrated 50 TB of data to Azure Data
+      Lake.
+    </p>
+  </article>
+  <article class="case">
+    <h3>Lead engineering teams</h3>
+    <p>
+      At Cymax, I moved the team to <strong>daily releases</strong> by automating deployments and changing how developers
+      merged their work. I also led the rollout of generative AI tools for developers.
+    </p>
+  </article>
+</section>
+
+<style>
+  section {
+    padding-block: clamp(4.5rem, 8vw, 9rem) clamp(2rem, 4vw, 5rem);
+  }
+  article {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(2rem, 5vw, 5rem);
+  }
+  .feature {
+    align-items: center;
+    margin-block: clamp(2rem, 4vw, 4.25rem) clamp(3rem, 5.5vw, 7rem);
+  }
+  .globe {
+    position: relative;
+    overflow: hidden;
+    background: var(--blue);
+    border-radius: 1rem;
+    aspect-ratio: 1.35;
+  }
+  .globe img {
+    position: absolute;
+    top: 10%;
+    left: 5%;
+    width: 90%;
+    height: auto;
+  }
+  .case {
+    border-top: 1px solid var(--line);
+    padding-block: clamp(2.25rem, 4vw, 4.5rem);
+  }
+  h3 {
+    font-size: clamp(2rem, 3.05vw, 3.75rem);
+    font-weight: 560;
+    letter-spacing: -0.04em;
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+  .case h3 {
+    font-size: clamp(1.65rem, 2.35vw, 3rem);
+    max-width: 19ch;
+  }
+  p {
+    font-size: clamp(1rem, 1.38vw, 1.3rem);
+    line-height: 1.55;
+    color: var(--muted);
+    max-width: 51ch;
+    letter-spacing: -0.018em;
+    text-wrap: pretty;
+  }
+  strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .description p {
+    margin-top: 1rem;
+  }
+  summary {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    gap: 0.55rem;
+    font-weight: 550;
+    margin-top: 1.5rem;
+    cursor: pointer;
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary:hover {
+    color: var(--blue);
+  }
+  details[open] :global(svg) {
+    transform: rotate(45deg);
+  }
+  details p {
+    font-size: 1rem;
+  }
+  @media (max-width: 1000px) {
+    .globe {
+      aspect-ratio: 1;
+    }
+    .globe img {
+      width: 115%;
+      left: -7.5%;
+      max-width: none;
+    }
+  }
+  @media (max-width: 720px) {
+    .globe {
+      aspect-ratio: 1.4;
+    }
+    .globe img {
+      width: 89%;
+      left: 5.5%;
+    }
+    article {
+      grid-template-columns: 100%;
+      gap: 1rem;
+    }
+    .feature {
+      gap: 1.4rem;
+      margin-bottom: 2.25rem;
+    }
+    .case h3 {
+      max-width: 24ch;
+    }
+    summary {
+      margin-top: 1rem;
+      min-height: 2.75rem;
+    }
+  }
+</style>

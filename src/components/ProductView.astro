@@ -1,0 +1,111 @@
+---
+interface Props {
+  label: string;
+  variants: { file: string; label: string; alt: string }[];
+}
+const { label, variants } = Astro.props;
+---
+
+<figure aria-label={label}>
+  <div class="model">
+    {
+      variants.map(({ file, alt }, i) => (
+        <img src={`/work/${file}.webp`} loading="lazy" alt={alt} hidden={i !== 0} />
+      ))
+    }
+  </div>
+  <div class="options" role="group" aria-label={label} hidden>
+    {
+      variants.map(({ label }, i) => (
+        <button type="button" aria-pressed={i === 0 ? "true" : "false"}>
+          {label}
+        </button>
+      ))
+    }
+  </div>
+</figure>
+<script>
+  for (const group of document.querySelectorAll<HTMLElement>(".options")) {
+    const buttons = group.querySelectorAll("button");
+    const images = group.closest("figure")!.querySelectorAll("img");
+    group.hidden = false;
+    buttons.forEach((button, index) => {
+      button.addEventListener("click", () => {
+        buttons.forEach((item, i) => {
+          item.setAttribute("aria-pressed", String(i === index));
+          images[i].hidden = i !== index;
+        });
+      });
+    });
+  }
+</script>
+<style>
+  figure {
+    background: #e9edf5;
+    position: relative;
+    border-radius: 1rem;
+    overflow: hidden;
+  }
+  .model {
+    position: relative;
+    aspect-ratio: 1.76;
+    margin: 4% auto 0;
+    display: grid;
+    place-items: center;
+    width: 85%;
+  }
+  img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    object-fit: contain;
+  }
+  img[hidden] {
+    display: none;
+  }
+  .options {
+    border-radius: 2rem;
+    background: white;
+    padding: 0.23rem;
+    width: fit-content;
+    margin: 4% auto 1.65rem;
+  }
+  .options:not([hidden]) {
+    display: flex;
+  }
+  button {
+    border-radius: 2rem;
+    min-height: 2.35rem;
+    padding-inline: clamp(0.8rem, 1.3vw, 1.5rem);
+    font-weight: 500;
+    font-size: 0.875rem;
+    letter-spacing: -0.015em;
+  }
+  button[aria-pressed="true"] {
+    background: var(--ink);
+    color: white;
+  }
+  button:hover:not([aria-pressed="true"]) {
+    color: var(--blue);
+  }
+  @media (max-width: 950px) {
+    button {
+      font-size: 0.815rem;
+    }
+    .options {
+      margin-bottom: 1rem;
+    }
+  }
+  @media (max-width: 380px) {
+    button {
+      font-size: 0.75rem;
+      padding-inline: 0.6rem;
+    }
+  }
+  @media (scripting: none) {
+    .model {
+      margin-bottom: 4%;
+    }
+  }
+</style>

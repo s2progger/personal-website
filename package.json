@@ -1,27 +1,39 @@
 {
-  "name": "personal-website",
+  "name": "simon-twogood",
+  "private": true,
   "type": "module",
-  "version": "0.0.1",
+  "engines": {
+    "node": ">=24.15.0"
+  },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "check": "astro check",
     "preview": "astro preview",
+    "resume": "npm run build && node scripts/resume.mjs",
+    "resume:private": "npm run build && node --env-file-if-exists=.env scripts/resume.mjs --private",
     "astro": "astro",
-    "check": "astro check"
+    "verify": "npm run check && npm run build && node scripts/resume.mjs --check && node scripts/test.mjs",
+    "artwork": "npm run build && node scripts/artwork.mjs && node scripts/globe.mjs"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.4",
-    "@astrojs/cloudflare": "^12.2.4",
-    "@astrojs/sitemap": "^3.2.1",
-    "@astrojs/tailwind": "^6.0.0",
-    "@octokit/graphql": "^8.2.1",
-    "astro": "^5.5.2",
-    "tailwindcss": "^3.4.17",
-    "typescript": "^5.8.2"
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource-variable/geist": "^6.0.0",
+    "@fontsource-variable/geist-mono": "^6.0.0",
+    "astro": "^7.5.3"
   },
   "devDependencies": {
-    "prettier": "^3.5.3",
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^24.19.5",
+    "axe-core": "^4.14.1",
+    "d3-geo": "^3.1.2",
+    "pdf-lib": "^1.17.1",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.8.0",
     "prettier-plugin-astro": "^0.14.1",
-    "prettier-plugin-tailwindcss": "^0.6.11"
+    "sharp": "^0.35.6",
+    "topojson-client": "^3.1.0",
+    "typescript": "^6.0.0",
+    "world-atlas": "^2.0.2"
   }
 }
