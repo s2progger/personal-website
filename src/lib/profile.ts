@@ -14,9 +14,9 @@ export const experience = [
     start: "Mar 2024",
     end: "Present",
     work: [
-      "Architect AI-native engineering workflows, distributed platforms and full-stack tools for Meta’s global fiber network.",
+      "Architect AI-native engineering workflows, distributed platforms, and full-stack tools for Meta’s global fiber network.",
       "Measured coding-agent reliability across repeated trials to set team standards; shipped reusable React/AG Grid libraries and domain CLIs paired with AI skills, and taught full-stack Next.js workshops for backend engineers.",
-      "Built direct, stateless CLI tools over live code, showing simpler tooling matched or outperformed a heavier retrieval layer on accuracy, latency and token cost without extra infrastructure.",
+      "Built direct, stateless CLI tools over live code, showing simpler tooling matched or outperformed a heavier retrieval layer on accuracy, latency, and token cost without extra infrastructure.",
       "Replaced brittle config files with an immutable, versioned policy platform using shadow validation and serverless dispatch; built fail-closed verification guardrails and Rust/Thrift server-side queries.",
     ],
   },
@@ -36,7 +36,7 @@ export const experience = [
     start: "Oct 2021",
     end: "Jun 2023",
     work: [
-      "Led product, design and engineering as subscription revenue grew 600%. Cut payment processing fees by 50% through infrastructure changes and partnerships.",
+      "Led product, design, and engineering as subscription revenue grew 600%. Cut payment processing fees by 50% through infrastructure changes and partnerships.",
       "Built an interactive estimating engine and a multi-merchant payments platform on AWS that reached $5M in annualized payment volume in its first year.",
     ],
   },
