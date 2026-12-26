@@ -13,7 +13,9 @@ import { links } from "../lib/profile";
     <a class="button" href={links.linkedin}>Message me on LinkedIn <Icon name="arrow" size={18} /></a>
     <div class="end">
       <span>© {new Date().getFullYear()} Simon Twogood</span>
-      <a href={links.antrica} class="text-link">Antrica Labs <Icon name="arrow" size={16} /></a>
+      <a href={links.antrica} class="text-link"
+        >Work with me through Antrica Labs <Icon name="arrow" size={16} /></a
+      >
       <a href={links.github} class="text-link">GitHub <Icon name="arrow" size={16} /></a>
       <a href="#top" class="text-link">Back to top <Icon name="up" size={16} /></a>
     </div>
@@ -65,13 +67,18 @@ import { links } from "../lib/profile";
   .end span {
     margin-right: auto;
   }
-  @media (max-width: 540px) {
+  @media (max-width: 820px) {
     .end {
       gap: 1.1rem;
       flex-wrap: wrap;
       font-size: 0.85rem;
     }
     .end span {
+      flex-basis: 100%;
+    }
+  }
+  @media (max-width: 510px) {
+    .end a:first-of-type {
       flex-basis: 100%;
     }
   }
