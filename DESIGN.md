@@ -98,14 +98,14 @@ The globe introduces an AI evaluation example. Ruled rows pair each capability w
 **Key characteristics**
 
 - Open space around dense drawings
-- Cobalt punctuation and near-black type
+- Cobalt accents and near-black type
 - Small, direct controls beside the work they change
 
 ## Colors
 
 ### Primary
 
-Use cobalt for the mark, heading periods, work button, globe field and keyboard focus. The deeper footer blue supports white type. Résumé blue links the section headings, bullet markers and product links.
+Use cobalt for the mark, work button, globe field and keyboard focus. The deeper footer blue supports white type. Résumé blue links the section headings, bullet markers and product links.
 
 ### Neutral
 
